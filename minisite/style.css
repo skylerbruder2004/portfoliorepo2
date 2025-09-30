@@ -168,11 +168,12 @@ p {
   font-family: quicksand-uniquifier;
   font-weight: 300;
   font-style: normal;
-  font-size: 17px;
+  font-size: 25px;
   margin: 0px;
   margin-left: 25px;
 }
 
 li {
   margin-left: 32px;
+  font-size: 17px;
 }
